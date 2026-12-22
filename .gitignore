@@ -1,0 +1,15 @@
+# Signing key: never commit it
+*.keystore
+*.jks
+build/
+*.apk
+*.idsig
+__pycache__/
+test/shots/
+test/*.png
+training/k/
+training/real/
+training/syn/
+training/syn2/
+training/noise/
+.DS_Store
